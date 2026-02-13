@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignSelf: 'center',
     marginBottom: 24,
-    elevation: 5,
+    elevation: 5, 
   },
   title: {
     fontSize: 26,
